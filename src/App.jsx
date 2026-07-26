@@ -2738,7 +2738,6 @@ function TestRunner({ sectionKey, testNumber, questions, onExit, onComplete }) {
       }
     }, 250);
     return () => clearInterval(interval);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [isDiagnostic, currentIndex, awaitingNext]);
 
   // Regular overall timestamp-based countdown.
